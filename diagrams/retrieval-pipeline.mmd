@@ -1,0 +1,11 @@
+flowchart LR
+    Q[User question] --> K[Keyword search]
+    Q --> V[Vector search]
+    K --> R[RRF merge]
+    V --> R
+    R --> C[Candidate passages]
+    C --> X[Cross-encoder reranker]
+    X --> T[Top evidence set]
+    T --> G[Structured generation]
+    G --> Z[Code verification]
+    Z --> O[Grounded answer]

@@ -1,0 +1,32 @@
+flowchart TB
+    subgraph Callers
+      A[HR AI agent]
+      B[Reviewer / demo UI]
+    end
+    subgraph Service
+      C[FastAPI boundary]
+      D[PII scrub and validation]
+      E[Entity and jurisdiction resolution]
+      F[LangGraph orchestration]
+      G[Evidence and rule verification]
+      H[Structured response]
+      C --> D --> E --> F --> G --> H
+    end
+    subgraph Sources
+      I[(Tenant-approved knowledge)]
+      J[(Shared reference knowledge)]
+    end
+    subgraph Models
+      K[Embedding model]
+      L[Cross-encoder]
+      M[LLM]
+    end
+    A --> C
+    B --> C
+    F <--> I
+    F <--> J
+    F --> K
+    F --> L
+    F --> M
+    H --> A
+    H --> B

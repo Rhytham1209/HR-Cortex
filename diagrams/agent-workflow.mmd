@@ -1,0 +1,20 @@
+sequenceDiagram
+    participant Agent as HR AI Agent
+    participant Cortex as Knowledge & Compliance Service
+    participant Search as Retrieval Layer
+    participant LLM as Model Provider
+    Agent->>Cortex: Request grounded context
+    Cortex->>Search: Hybrid search and rerank
+    Search-->>Cortex: Relevant passages and source metadata
+    Cortex->>LLM: Generate structured, cited answer
+    LLM-->>Cortex: Candidate answer with citations
+    Cortex->>Cortex: Verify claims and citations in code
+    Cortex-->>Agent: Grounded context and source references
+    Agent->>Cortex: Request guardrails
+    Cortex-->>Agent: Checkable rules and agent instructions
+    Note over Agent: Agent drafts HR content
+    Agent->>Cortex: Submit generated output for validation
+    Cortex->>LLM: Assess checks that require semantic review
+    LLM-->>Cortex: Structured candidate findings
+    Cortex->>Cortex: Verify evidence and compute verdict
+    Cortex-->>Agent: Verdict, findings, fixes, review flags

@@ -1,0 +1,17 @@
+{
+  "status": "ok",
+  "context_ref": "demo-context-001",
+  "answer": "The fictional policy states that eligible employees may request flexible working arrangements, subject to manager review. [1]",
+  "sources": [
+    {
+      "source_ref": "demo-source-001",
+      "title": "Example Flexible Working Policy",
+      "section": "Requests and approvals",
+      "page": 3,
+      "trust_tier": "tenant_approved"
+    }
+  ],
+  "coverage": "tenant_documents",
+  "needs_human_review": false,
+  "notice": "Fictional example. Not an actual production response or API contract."
+}

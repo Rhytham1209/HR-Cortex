@@ -1,0 +1,21 @@
+{
+  "verdict": "needs_review",
+  "counts": {
+    "passed": 1,
+    "failed": 0,
+    "needs_review": 1
+  },
+  "findings": [
+    {
+      "rule_id": "rule-003",
+      "status": "needs_review",
+      "evidence": "The sample output recommends shortlisting a candidate.",
+      "suggested_fix": "Route the recommendation to an authorized human reviewer."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "A hiring recommendation requires human judgement."
+  ],
+  "notice": "Fictional illustrative result. Not an actual production API response."
+}

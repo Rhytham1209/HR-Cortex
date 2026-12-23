@@ -1,0 +1,30 @@
+{
+  "guardrail_set_ref": "demo-rules-001",
+  "rules": [
+    {
+      "id": "rule-001",
+      "type": "MUST",
+      "severity": "medium",
+      "rule": "If the role is described as eligible for flexible working, include the approval condition from the approved policy.",
+      "source_ref": "demo-source-001",
+      "check_hint": "required_phrase"
+    },
+    {
+      "id": "rule-002",
+      "type": "MUST_NOT",
+      "severity": "high",
+      "rule": "Do not include personal contact information about an applicant.",
+      "source_ref": "baseline-demo",
+      "check_hint": "personal_data"
+    },
+    {
+      "id": "rule-003",
+      "type": "NEEDS_REVIEW",
+      "severity": "high",
+      "rule": "Any recommendation to hire, reject, rank, or shortlist an individual requires human review.",
+      "source_ref": "baseline-demo",
+      "check_hint": "hiring_decision"
+    }
+  ],
+  "notice": "Fictional illustrative rules only. Not legal advice or an approved HR policy."
+}
